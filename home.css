@@ -44,10 +44,6 @@
 .home .game-links li:first-child { width: 100%; }
 .home .game-links li:first-child a { width: 100%; }
 .home .game-links a { font: 600 .87rem/1.4 var(--f-body); min-height: 42px; padding-inline: .65rem; }
-.home .game-credit { padding-top: .9rem; margin-top: auto; color: var(--muted); font-size: .84rem; }
-.home .game-credit summary { cursor: pointer; min-height: 36px; line-height: 2.3; }
-.home .game-credit summary:hover { color: var(--text); }
-.home .game-credit p.note { margin: .2rem 0 .5rem; font-size: .82rem; }
 .home .thanks { font-size: .86rem; }
 .home .portfolio { border-top: 1px solid var(--soil-3); }
 .home .home-services { grid-template-columns: repeat(2, minmax(0,1fr)); margin: 1.4rem 0 1.7rem; }
