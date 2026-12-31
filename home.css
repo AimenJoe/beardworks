@@ -1,14 +1,14 @@
 /* Homepage-specific portfolio presentation; shared contact/work/privacy styles stay intact. */
 @font-face {
   font-family: "Galmuri11";
-  src: url("fonts/galmuri11-sub.woff2?v=20270101") format("woff2");
+  src: url("fonts/galmuri11-sub.woff2?v=20270101b") format("woff2");
   font-display: swap;
 }
 .home .wrap { max-width: 78rem; }
 .home .top { background: #17130ff5; }
 .home .top .wrap { padding-block: .8rem; }
 .home .hero {
-  padding-block: clamp(2.4rem, 6vw, 5.1rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
   background:
     radial-gradient(42rem 24rem at 14% 48%, #f2cd5c14, transparent 75%),
     linear-gradient(150deg, #231c13, var(--soil) 75%);
@@ -16,9 +16,7 @@
 .home .hero .wrap { grid-template-columns: 1fr; gap: 1.3rem; align-items: center; }
 .home .hero .logo { width: 116px; height: 116px; }
 .home h1 { font-size: clamp(2.15rem, 6vw, 4.1rem); line-height: 1.12; margin: .35rem 0 .9rem; }
-.home .hero-statement { font-size: clamp(1.25rem, 2.8vw, 2rem); font-weight: 650; color: var(--glow); margin: .2rem 0 .85rem; letter-spacing: -.035em; line-height: 1.4; text-wrap: balance; }
 .home .hero .lede { max-width: 47rem; margin: .7rem 0; font-size: clamp(1rem, 1.5vw, 1.17rem); }
-.home .hero .meta { margin: .85rem 0 0; }
 .home .links a, .home .links span { min-height: 42px; line-height: 1.5; display: inline-flex; align-items: center; justify-content: center; gap: .3em; padding: .6rem .8rem; }
 .home .links a span { padding: 0; min-height: 0; color: inherit; background: transparent; border: none; }
 .home .links a:hover { border-color: var(--glow); }
@@ -51,12 +49,12 @@
 .home .game-credit summary:hover { color: var(--text); }
 .home .game-credit p.note { margin: .2rem 0 .5rem; font-size: .82rem; }
 .home .thanks { font-size: .86rem; }
-.home .hire-section { border-top: 1px solid var(--soil-3); }
+.home .portfolio { border-top: 1px solid var(--soil-3); }
 .home .home-services { grid-template-columns: repeat(2, minmax(0,1fr)); margin: 1.4rem 0 1.7rem; }
 .home .home-services li { background: #221c16; border-radius: 6px; padding: 1.15rem; }
 .home .home-services b { font-size: 1.05rem; line-height: 1.5; margin-bottom: .45rem; }
 .home .home-services span { font-size: .95rem; }
-.home .contact-section { padding-bottom: 0; border-top: 1px solid var(--soil-3); }
+.home .contact-section { border-top: 1px solid var(--soil-3); }
 .home .contact-section p { max-width: 42rem; }
 @media (min-width: 720px) {
   .home .hero .wrap { grid-template-columns: 180px minmax(0,1fr); gap: 2rem 2.8rem; }
